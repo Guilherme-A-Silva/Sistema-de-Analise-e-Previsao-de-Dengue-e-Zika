@@ -1,0 +1,38 @@
+{
+  "casos": [
+    {
+      "data_notificacao": "2024-01-15",
+      "data_sintomas": "2024-01-10",
+      "tipo_doenca": "DENGUE",
+      "status": "CONFIRMADO",
+      "idade": 35,
+      "sexo": "M",
+      "latitude": -5.1875,
+      "longitude": -37.3441,
+      "bairro": "Centro"
+    },
+    {
+      "data_notificacao": "2024-01-16",
+      "data_sintomas": "2024-01-11",
+      "tipo_doenca": "ZIKA",
+      "status": "CONFIRMADO",
+      "idade": 28,
+      "sexo": "F",
+      "latitude": -5.1880,
+      "longitude": -37.3450,
+      "bairro": "Alto da Conceição"
+    },
+    {
+      "data_notificacao": "2024-01-17",
+      "data_sintomas": "2024-01-12",
+      "tipo_doenca": "DENGUE",
+      "status": "CONFIRMADO",
+      "idade": 42,
+      "sexo": "M",
+      "latitude": -5.1890,
+      "longitude": -37.3460,
+      "bairro": "Bom Jardim"
+    }
+  ]
+}
+

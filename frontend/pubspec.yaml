@@ -1,0 +1,43 @@
+name: dengue_app
+description: Sistema de análise e previsão de casos de dengue e Zika
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # HTTP e API
+  http: ^1.1.0
+  dio: ^5.4.0
+  
+  # Estado
+  provider: ^6.1.1
+  flutter_riverpod: ^2.4.9
+  
+  # UI
+  cupertino_icons: ^1.0.6
+  google_maps_flutter: ^2.5.0
+  fl_chart: ^0.65.0
+  syncfusion_flutter_charts: ^24.1.41
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.1
+  
+  # Utilitários
+  intl: ^0.18.1
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.1
+  geolocator: ^10.1.0
+  permission_handler: ^11.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
